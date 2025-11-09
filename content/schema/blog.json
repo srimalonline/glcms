@@ -1,0 +1,57 @@
+{
+  "name": "blog",
+  "displayName": "Blog Post",
+  "description": "A blog post with title, description, tags, and publication status",
+  "useYearFolder": true,
+  "fields": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Title of the blog post"
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "required": true,
+      "description": "Short description for the blog post"
+    },
+    {
+      "name": "author",
+      "type": "string",
+      "required": false,
+      "description": "Author name"
+    },
+    {
+      "name": "published",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "description": "Whether the post is published"
+    },
+    {
+      "name": "tags",
+      "type": "array",
+      "required": false,
+      "description": "Array of tags"
+    },
+    {
+      "name": "featuredImage",
+      "type": "string",
+      "required": false,
+      "description": "Path to featured image"
+    },
+    {
+      "name": "createdAt",
+      "type": "date",
+      "required": true,
+      "description": "Creation date"
+    },
+    {
+      "name": "updatedAt",
+      "type": "date",
+      "required": true,
+      "description": "Last update date"
+    }
+  ]
+}

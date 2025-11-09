@@ -1,0 +1,62 @@
+{
+  "name": "portfolio",
+  "displayName": "Portfolio Project",
+  "description": "A portfolio project showcasing work",
+  "fields": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Project title"
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "required": true,
+      "description": "Project description"
+    },
+    {
+      "name": "technologies",
+      "type": "array",
+      "required": false,
+      "description": "Technologies used"
+    },
+    {
+      "name": "liveUrl",
+      "type": "string",
+      "required": false,
+      "description": "Link to live project"
+    },
+    {
+      "name": "githubUrl",
+      "type": "string",
+      "required": false,
+      "description": "Link to GitHub repository"
+    },
+    {
+      "name": "featured",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "description": "Whether project is featured"
+    },
+    {
+      "name": "image",
+      "type": "string",
+      "required": false,
+      "description": "Project image"
+    },
+    {
+      "name": "createdAt",
+      "type": "date",
+      "required": true,
+      "description": "Creation date"
+    },
+    {
+      "name": "updatedAt",
+      "type": "date",
+      "required": true,
+      "description": "Last update date"
+    }
+  ]
+}
